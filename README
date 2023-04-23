@@ -1,0 +1,8 @@
+get_forces.py:
+	calculate harmonic heat flux from VASP output
+	(1ns-long MD run process in about 1-hour)
+heat_.py:
+	validation script for small case (VASP-6.4)
+
+
+
